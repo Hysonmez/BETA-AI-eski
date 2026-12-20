@@ -11,10 +11,11 @@
   header h1 { font-size:18px; margin:0; } header h1 b { color:var(--acc); }
   .chip { padding:3px 10px; border:1px solid var(--ln); border-radius:999px; color:var(--mt); font-size:12px; }
   .chip b { color:var(--tx); font-weight:600; }
-  main { display:grid; grid-template-columns: 1.25fr 1fr; gap:12px; padding:12px 18px; height:calc(100vh - 54px); }
+  main { display:grid; grid-template-columns: 1.25fr 1fr; grid-template-rows:minmax(0,1fr); gap:12px; overflow:hidden; padding:12px 18px; height:calc(100vh - 54px); }
   .pn { background:var(--pn); border:1px solid var(--ln); border-radius:10px; padding:12px; position:relative; }
   .pn h2 { margin:0 0 8px; font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--mt); font-weight:600; }
-  #harita { width:100%; height:calc(100% - 24px); display:block; }
+  main > section, .sag > div { min-height:0; overflow:hidden; }
+  #harita, #zaman { position:absolute; left:12px; right:12px; top:36px; bottom:12px; width:calc(100% - 24px); height:calc(100% - 48px); display:block; }
   .sag { display:grid; grid-template-rows:auto auto 1fr auto; gap:12px; min-height:0; }
   #durum { font-size:26px; font-weight:700; padding:16px; border-radius:10px; text-align:center; transition:background .2s; }
   .ok { background:#12261a; color:var(--ok); border:1px solid #23863688; }
@@ -23,7 +24,6 @@
   .bar div.t { height:14px; background:#0d1117; border-radius:4px; overflow:hidden; }
   .bar div.t i { display:block; height:100%; width:0; transition:width .1s; }
   .bar span:last-child { text-align:right; font-variant-numeric:tabular-nums; }
-  #zaman { width:100%; height:calc(100% - 24px); display:block; }
   .alt { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
   button { background:#21262d; color:var(--tx); border:1px solid var(--ln); border-radius:6px; padding:7px 12px; cursor:pointer; font:inherit; }
   button:hover { border-color:var(--acc); }
